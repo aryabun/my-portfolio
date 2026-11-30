@@ -15,7 +15,8 @@
           <!-- Your specific content goes here -->
           <div class="d-flex flex-lg-row flex-column flex-lg-fill align-items-lg-end align-items-center">
             <div class="d-flex flex-column justify-content-end">
-              <h1 class="title-lg m-0">Let's talk
+              <h1 class="m-0" style="font-size: 64px;">
+                Let's talk
               </h1>
             </div>
             <div class="d-flex flex-column justify-content-end">
@@ -27,7 +28,7 @@
           </div>
           <div class="d-flex flex-column justify-content-center mx-4 mt-4">
             <div class="d-flex flex-column m-4">
-              <a href="/bunarya-resume2026-site.pdf" download="Bun_Arya_Resume.pdf" class="download btn btn-light btn-outline-dark">
+              <a href="/BunArya-Resume2026_updated.pdf" download="Bun_Arya_Resume.pdf" class="download btn btn-light btn-outline-dark">
                 Download CV </a>
             </div>
             <p class="text-center"></p>

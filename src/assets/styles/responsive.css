@@ -1,3 +1,11 @@
+@media (min-width: 992px) {
+    .container {
+        max-width: none;
+        margin: 0;
+        padding: 0 200px;
+    }
+}
+
 @media (max-width: 768px) {
     section#contact {
         top: 6rem;
@@ -12,8 +20,8 @@
     .title-lg {
         margin: 0 3rem;
         letter-spacing: 12px;
-        font-size: 42px;
-        line-height: 42px;
+        font-size: 85px;
+        line-height: 90px;
     }
 
     .title-md {
@@ -21,6 +29,13 @@
         font-size: 2.5rem;
         line-height: 5rem;
         margin: 0;
+    }
+
+    .sub-text {
+        font-family: var(--headline-font);
+        font-weight: 200;
+        font-size: 24px;
+        /* color: var(--primary-950); */
     }
 
     .pfp-container {
@@ -56,90 +71,14 @@
         pointer-events: none;
     }
 
-    .content-block {
-        width: 100%;
-        padding-left: 15px;
-        padding-right: 15px;
-    }
-
-    .content-block {
-        padding: 10px 10px 10px 22px;
-        position: relative;
-        background: inherit;
-        /* width: 50%; */
-    }
-
-    .content-block::after {
-        content: '';
-        position: absolute;
-        top: calc(50% - 5px);
-        background: #ffffff;
-        z-index: 1;
-    }
-
-
-    .content-block::before {
-        content: '';
-        position: absolute;
-        width: 25px;
-        height: 2px;
-        top: calc(50% + 2px);
-        background: var(--dark);
-        z-index: 1;
-        left: -3px;
-    }
-
-    .content-block .icon {
-        visibility: hidden;
-        /* left: 25px; */
-    }
-
-    .content-block .content {
-        border: 2px solid var(--dark);
-        position: relative;
-        padding: 25px 25px 25px 25px;
-        border-radius: 50px;
-    }
-
-    .content-block .content h2 {
-        margin: 0;
-        font-size: 17px;
-        font-weight: normal;
-        color: var(--dark);
-    }
-
     .arrow-icon {
         transform: rotate(270deg);
-    }
-
-    .home {
-        overflow-x: hidden;
-        /* prevents horizontal gap on right */
-    }
-
-    .home::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        /* match parent height, not just viewport */
-        background-size: 180%;
-        /* fits full width, natural height */
-        background-position: center 40%;
-        background-repeat: no-repeat;
-    }
-
-    .home::after {
-        background: linear-gradient(to top,
-                rgba(255, 255, 255, 1) 25%, rgba(255, 255, 255, 0.8) 35%, rgba(255, 255, 255, 0) 45%);
     }
 
     .content-overlay {
         position: relative;
         z-index: 5;
-        bottom: 30px;
+        /* bottom: 30px; */
         width: 100%;
     }
 
