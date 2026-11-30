@@ -10,7 +10,7 @@
                         class="d-none flex-shrink-0 d-lg-flex d-flex flex-row align-items-center w-100 gap-5 justify-content-md-end">
                         <h5><a href="#home">Home</a></h5>
                         <h5><a href="#about-me">About me</a></h5>
-                        <h5><a href="#my-work">My work</a></h5>
+                        <!-- <h5><a href="#my-work">My work</a></h5> -->
                         <h5><a href="#contact">Contact</a></h5>
                     </div>
                     <div class="plus-element d-flex flex-row d-lg-none justify-content-center align-items-center ">
