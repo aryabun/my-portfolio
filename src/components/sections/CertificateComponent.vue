@@ -3,7 +3,7 @@
         <main :id="id" class="container">
             <div class="animate-row d-flex flex-column m-3">
                 <HeaderComponent id="certificate-header" label="Certificates" />
-                <div class="d-flex flex-column gap-4 certificate-timeline py-5">
+                <div class="d-flex flex-column gap-4 certificate-timeline py-xl-3">
                     <div class="d-flex flex-row justify-content-between align-items-center">
                         <div class="d-flex flex-column">
                             <h4>Graphic Design Specialist - Short Course</h4>

@@ -3,15 +3,12 @@
         <main :id="id" class="container">
             <div class="exp-row d-flex flex-column m-3">
                 <HeaderComponent id="exp-header" label="Experiences" />
-                <div class="d-flex flex-column gap-4 exp-timeline py-5">
-
-                    <div class="d-flex flex-row justify-content-between align-items-center">
-                        <div class="d-flex flex-column">
-                            <h4>Freelance Frontend web developer</h4>
-                        </div>
-                        <h4>Aug 2024 - Dec 2025</h4>
+                <div class="d-flex flex-column gap-4 exp-timeline py-xl-3">
+                    <div class="d-flex flex-md-row flex-column  justify-content-between">
+                        <h4>Freelance Frontend web developer</h4>
+                        <p class="fw-bold text-base">Aug 2024 - Jan 2026</p>
                     </div>
-                    <div class="d-flex flex-row justify-content-between align-items-center"
+                    <div class="d-flex flex-md-row flex-column justify-content-between"
                         v-for="(exp, i) in experiences" :key="i">
                         <div class="d-flex flex-column">
                             <h4><a v-if="exp.org" :href="exp.org.link" target="_blank">{{
@@ -19,7 +16,7 @@
                             <p>{{ exp.title }}
                             </p>
                         </div>
-                        <h4>{{ exp.date }}</h4>
+                        <p class="fw-bold text-base">{{ exp.date }}</p>
                     </div>
                 </div>
             </div>
@@ -44,7 +41,7 @@ const experiences = [
     {
         date: 'Feb 2023 - Oct 2023',
         title: 'ODOO Developer Intern',
-        org: { name: 'RMA CAMBODIA PLC.', link: 'https://rmagroup.com/' },
+        org: { name: 'RMA Cambodia PLC.', link: 'https://rmagroup.com/' },
     },
     {
         date: 'Jun 2022 - Oct 2022',

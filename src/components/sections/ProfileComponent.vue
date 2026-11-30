@@ -3,9 +3,9 @@
         <main :id="id" class="container">
             <div class="animate-row d-flex flex-column my-4">
                 <HeaderComponent id="profile-header" label="Profile" />
-                <div class="pfp-card mx-3">
-                    <div class="d-flex flex-column">
-                        <div class="mx-auto avatar-wrapper">
+                <div class="pfp-card mx-3 d-flex flex-column flex-xl-row p-lg-5 gap-5">
+                    <div class="d-flex flex-column gap-2 align-items-center justify-content-center">
+                        <div class="avatar-wrapper">
                             <!-- Profile photo, clipped to circle -->
                             <div class="pfp-container">
                                 <img src="@/assets/img/IMG4449.png" alt="profile_pic" class="avatar-pic" />
@@ -13,9 +13,6 @@
                             <!-- Frame overlays on top, NOT inside pfp-container -->
                             <img src="@/assets/img/frame.png" alt="frame" class="avatar-frame" />
                         </div>
-
-                    </div>
-                    <div class="d-flex flex-column gap-2 mx-auto align-items-center">
                         <div class="d-flex flex-wrap align-items-center gap-2">
                             <i class='bx bx-map'></i><span>Phnom Penh, Cambodia</span>
                         </div>
@@ -31,49 +28,56 @@
                             </a>
                             <a class="p-0 btn btn-link d-flex align-items-center"
                                 href="https://www.instagram.com/apsararya_/" target="_blank">
-                                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt=""
-                                    style="width: 30px;">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+                                    alt="" style="width: 30px;">
                             </a>
                         </div>
                     </div>
-                    <div class="d-flex flex-column mx-2 p-4 ">
-                        <div class="d-flex flex-column mb-4 text-center">
+                    <div class="d-flex flex-column mx-2">
+                        <div class="d-flex flex-column mb-4 text-wrap ">
                             <p class="my-2">I am a frontend developer, graduated from Institute of Technology of
-                                Cambodia . I have a solid background in frontend development using VueJs/NuxtJs.
+                                Cambodia . I have a solid background in frontend development using <span class="fw-bold"> VueJs/NuxtJs.</span>
                             </p>
                             <p class="my-2">
-                                Additionally, my previous experience in a startup environment allowed me to expand my
-                                skills into backend development with Laravel (PHP) and assisting with mobile development
+                                My previous experience in a startup environment allowed me to expand
+                                my
+                                skills into backend development with Laravel (PHP) and assisting with mobile
+                                development
                                 team using Flutter.
                             </p>
-                            <p class="my-2">This cross-platform experience allows me to collaborate effectively. I'm currently searching new challenges and opportunities to enhance my skills.
+                            <p class="my-2">This cross-platform experience allows me to collaborate effectively. I'm
+                                currently searching new challenges and opportunities to enhance my skills.
                             </p>
                         </div>
-                        <div class="d-flex flex-column align-items-center justify-content-center m-2">
+                        <div class="d-flex flex-column m-2">
                             <span class="fw-bold uppercase d-flex flex-row align-items-center">
                                 <span class="me-2" style="font-size: 25px;"><i class='bx bx-terminal'></i></span>
                                 Core Tech Stack :</span>
-                            <span class="fw-bold d-flex flex-wrap align-items-center">
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">JavaScript</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">TypeScript</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">Php</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">VueJs</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">NuxtJs</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">Bootstrap</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">TailwindCSS</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">Laravel</div>
+                            <span class="fw-bold d-flex flex-wrap align-items-center gap-2">
+                                <div class="badge border border-secondary text-dark rounded-pill">JavaScript
+                                </div>
+                                <div class="badge border border-secondary text-dark rounded-pill">TypeScript
+                                </div>
+                                <div class="badge border border-secondary text-dark rounded-pill">Php</div>
+                                <div class="badge border border-secondary text-dark rounded-pill">VueJs</div>
+                                <div class="badge border border-secondary text-dark rounded-pill">NuxtJs</div>
+                                <div class="badge border border-secondary text-dark rounded-pill">Bootstrap
+                                </div>
+                                <div class="badge border border-secondary text-dark rounded-pill">TailwindCSS
+                                </div>
+                                <div class="badge border border-secondary text-dark rounded-pill">Laravel</div>
                             </span>
                         </div>
-                        <div class="d-flex flex-column align-items-center justify-content-center m-2">
+                        <div class="d-flex flex-column m-2">
                             <span class="fw-bold uppercase d-flex flex-row align-items-center">
                                 <span class="me-2" style="font-size: 25px;"><i class='bx bx-palette'></i></span>
                                 Hobbies :</span>
-                            <span class="fw-bold d-flex flex-wrap align-items-center">
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">Read</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">Movie</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">Fitness</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">Music</div>
-                                <div class="m-2 badge border border-secondary text-dark rounded-pill">Travel</div>
+                            <span class="fw-bold d-flex flex-wrap align-items-center gap-2">
+                                <div class="badge border border-secondary text-dark rounded-pill">Read</div>
+                                <div class="badge border border-secondary text-dark rounded-pill">Movie</div>
+                                <div class="badge border border-secondary text-dark rounded-pill">Fitness</div>
+                                <div class="badge border border-secondary text-dark rounded-pill">Music</div>
+                                <div class="badge border border-secondary text-dark rounded-pill">Travel</div>
                             </span>
                         </div>
                     </div>

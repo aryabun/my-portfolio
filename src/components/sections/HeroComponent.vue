@@ -2,13 +2,13 @@
   <section id="home">
     <!-- class="home-bg" -->
     <main :id="id" class="home">
-      <div class="container content-overlay d-flex flex-column justify-content-end align-items-center">
+      <div class="container content-overlay d-flex flex-column justify-content-end text-center align-items-center">
         <h1 class=" fw-bold name title-lg mb-0">Bun Arya</h1>
-        <div class="d-flex flex-column align-items-justify animate-des">
-          <span class="d-block m-0 sub-text">Front-end developer, UI/UX designer</span>
+        <div class="d-flex flex-md-row flex-column align-items-justify animate-des">
+          <span class="d-block sub-text">Front-end developer,</span>
+          <span class="d-block sub-text"> UI/UX designer</span>
         </div>
-        <img src="@/assets/img/IMG_4457.png" alt="Your Image" class="img-fluid" width="700" height="700"
-          style="margin-top: -40px;">
+        <img src="@/assets/img/IMG_4457.png" alt="Your Image" class="img-fluid" width="700" height="700">
       </div>
 
     </main>

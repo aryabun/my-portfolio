@@ -19,7 +19,7 @@
     --primary-950: #003413;
     --light: #ffffff;
     --dark: var(--primary-950);
-    --btn-dark: #080909;
+    /* --btn-dark: #080909; */
     --icon-width: 25px;
     /* IE and edge */
     -ms-overflow-style: none;
@@ -38,7 +38,7 @@
     /*letter-spacing: .04em; */
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    color: var(--dark);
+    /* color: var(--dark); */
 }
 
 section#contact {
@@ -116,7 +116,7 @@ nav a.active {
     /* color: var(--primary-950); */
 }
 .btn-dark {
-    background-color: var(--btn-dark);
+    background-color: var(--dark);
 
     &:hover {
         background-color: var(--bs-btn-bg);

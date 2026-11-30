@@ -3,8 +3,8 @@
         <main :id="id" class="container">
             <div class="animate-row d-flex flex-column m-3">
                 <HeaderComponent id="education-header" label="Education" />
-                <div class="d-flex flex-column gap-4 education-timeline py-5">
-                    <div class="d-flex flex-row justify-content-between align-items-center">
+                <div class="d-flex flex-column gap-4 education-timeline  py-xl-3">
+                    <div class="d-flex flex-md-row flex-column  justify-content-between">
                         <div class="d-flex flex-column">
                             <h4><a href="https://itc.edu.kh/" target="_blank">Institute of Technology of
                                     Cambodia <i class='bx bx-link'></i></a></h4>
@@ -12,16 +12,16 @@
                                 Bachelor of Science in Computer Science
                             </p>
                         </div>
-                        <h4>2018-2023</h4>
+                        <p class="fw-bold text-base">2018-2023</p>
                     </div>
-                    <div class="d-flex flex-row justify-content-between align-items-center">
+                    <div class="d-flex flex-md-row flex-column  justify-content-between">
                         <div class="d-flex flex-column">
                             <h4>Santhormuk Highschool</h4>
                             <p>
                                 Highschool graduate
                             </p>
                         </div>
-                        <h4>2012-2018</h4>
+                        <p class="fw-bold text-base">2012-2018</p>
                     </div>
                 </div>
             </div>

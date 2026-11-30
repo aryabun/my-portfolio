@@ -9,6 +9,7 @@ import './assets/styles/main.css'
 import './assets/styles/responsive.css'
 import 'boxicons'
 import 'boxicons/css/boxicons.min.css';
+import router from './router.js'
 
 
-createApp(App).use(store).mount('#app')
+createApp(App).use(store).use(router).mount('#app')
